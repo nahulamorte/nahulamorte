@@ -8,7 +8,7 @@ I'm software developer & Data Engineer. I have knowledge of frontend and backend
 
 * 🌍  I'm based in Tandil, Argentina.
 * ✉️  You can contact me at [nahuellamorte@gmail.com](mailto:nahuellamorte@gmail.com )
-* 🧠  I'm currently doing a professional internship with the Loberia government
+* 🧠  I'm currently doing a professional internship with the Loberia government and open to development roles
 * 💬  Ask me about I'm worked in UNICEN as an assistant professor.
 
 ## 🧰 Technical Skills
@@ -33,6 +33,9 @@ Git · Docker · Postman · AWS · Linux
 
 ### 🔁 Methodologies
 Agile (Scrum, Kanban) · Jira
+
+### 💡 Electronics 
+Arduino - Arduino IDE
 
 
 
